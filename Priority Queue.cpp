@@ -14,6 +14,8 @@ public:
         pq[n] = x;
         n++;
     }
+
+
     void deleteElement()
     {
         if (n == 0)
