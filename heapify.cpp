@@ -1,7 +1,6 @@
 #include <iostream>
 using namespace std;
 
-// Function to maintain Max Heap
 void heapify(int arr[], int n, int i)
 {
     int largest = i;
